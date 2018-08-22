@@ -1,6 +1,6 @@
 Welcome to the Quake Report AndroidApp Screenshot.
 
-![](http://mohamedsaleh.byethost4.com/Quake/Screenshot_1534917341.png)
+<img src = "http://mohamedsaleh.byethost4.com/Quake/Screenshot_1534917341.png" />
 
 ![](http://mohamedsaleh.byethost4.com/Quake/Screenshot_1534917306.png)
 
